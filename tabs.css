@@ -1,0 +1,28 @@
+code-tabs {
+  display: block;
+  margin: 1em 0;
+}
+code-tabs code-tab {
+  display: none;
+  padding: 1em;
+  border: 1px solid #ccc;
+  border-top: none;
+}
+code-tabs code-tab.active {
+  display: block;
+}
+code-tabs .tab-buttons {
+  display: flex;
+  border-bottom: 1px solid #ccc;
+}
+code-tabs .tab-buttons button {
+  background: #f7f7f7;
+  border: 1px solid #ccc;
+  border-bottom: none;
+  padding: 0.5em 1em;
+  cursor: pointer;
+}
+code-tabs .tab-buttons button.active {
+  background: white;
+  font-weight: bold;
+}
